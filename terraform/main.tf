@@ -19,7 +19,7 @@ provider "aws" {
 }
 provider "aws" {
   alias  = "us_east_1"
-  region = "us-east-1"
+  region = var.aws_certificate_region
 }
 
 #getting existing hosted zone for from route53
